@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_weather
+    columns:
+      - name: city
+        tests:
+          - unique
+          - not_null
+      - name: current_temperature_c
+        tests:
+          - not_null
+      - name: observation_count
+        tests:
+          - not_null

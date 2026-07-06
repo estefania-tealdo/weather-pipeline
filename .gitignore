@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# DuckDB database file (regenerable by running the pipeline)
+data/*.duckdb
+
+# dbt
+weather_dbt/target/
+weather_dbt/logs/
+weather_dbt/dbt_packages/
+
+# Great Expectations
+gx/uncommitted/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# logs
+logs/
